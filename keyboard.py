@@ -5,6 +5,7 @@ Author: LucasG (https://github.com/lucasg)
 Source: http://stackoverflow.com/questions/13564851/generate-keyboard-events
 """
 
+import utils.session
 import time
 import ctypes
 
